@@ -1,6 +1,6 @@
 module github.com/andrepester/rag-search-mcp
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/ledongthuc/pdf v0.0.0-20261125152515-e8918f005efa
