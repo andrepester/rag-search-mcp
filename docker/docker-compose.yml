@@ -14,6 +14,8 @@ services:
       - ${HOST_INDEX_DIR:-./data/index}:/data
 
   rag-mcp:
+    # Match the target architecture of both Go binaries in the Dockerfile.
+    platform: linux/amd64
     build:
       context: .
       dockerfile: docker/Dockerfile

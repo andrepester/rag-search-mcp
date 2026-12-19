@@ -20,6 +20,11 @@ setups cannot work. Newer Docker Desktop and Docker Engine releases are
 acceptable when they preserve the Compose and bind-mount behavior used by this
 repository.
 
+The Go build runs on the builder's native platform. Compose uses
+`linux/amd64` for the `rag-mcp` runtime to match the two Go binaries.
+ARM hosts need amd64 emulation for this service. For a standalone runtime
+build, use `docker build --platform linux/amd64 -f docker/Dockerfile .`.
+
 ## Portability Guardrails
 
 - Host scripts must remain POSIX `sh` compatible and start with `#!/bin/sh`.
